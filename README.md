@@ -51,7 +51,7 @@ An AI chatbot interface developed for conversational AI applications.
 > One year of discipline, learning, building, and growth.
 
 <!-- COUNTDOWN_START -->
-### 340 Days : 23 Hours : 31 Minutes : 57 Seconds
+### 340 Days : 18 Hours : 11 Minutes : 15 Seconds
 
 **One year. One commitment. No excuses.**
 
