@@ -42,12 +42,12 @@ An AI-powered educational problem-solving platform designed to help students lea
 An AI chatbot interface designed for conversational AI applications.
 
 ---
+ 
+ ## 📊 GitHub Statistics
 
-## 📊 GitHub Statistics
+![GitHub Stats](./profile/stats.svg)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sunilach12&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sunilach12&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](./profile/top-langs.svg)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=sunilach12&theme=tokyonight&hide_border=true)
 
