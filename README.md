@@ -1,58 +1,81 @@
-# Sunil Acharya
+# Hi, I'm Sunil Acharya 👋
 
-**BTech AI Student | Aspiring AI Engineer**
+### BTech Artificial Intelligence Student | Aspiring AI Engineer
 
-Orchid College of Management and Technology, Kathmandu, Nepal.
+I am an AI student passionate about building intelligent systems, exploring emerging technologies, and solving real-world problems through Artificial Intelligence.
 
----
-
-## About Me
-
-I am an Artificial Intelligence student interested in Machine Learning, Deep Learning, and developing practical AI solutions to real-world problems.
-
-## Technical Skills
-
-- **Programming:** Python, JavaScript
-- **Artificial Intelligence:** Machine Learning, Deep Learning
-- **Languages:** Nepali, English
+- 🎓 BTech in Artificial Intelligence
+- 🤖 Interested in Machine Learning, Deep Learning, NLP and Generative AI
+- 🧠 Exploring RAG systems and AI engineering
+- 💻 Building practical AI applications
+- 🌏 Based in Kathmandu, Nepal
+- 🎯 Goal: Become an AI Engineer and contribute to meaningful technology.
 
 ---
 
-## Featured Projects
+## 🛠️ Tech Stack & Technologies
 
-### ExamWise AI
-An AI-powered educational platform designed to support students with exam preparation and personalized learning.
+**Programming Languages**
 
-### Chatmodel
-An AI chatbot interface developed for conversational AI applications.
+Python · JavaScript
 
- 
+**Artificial Intelligence**
 
-## GitHub Statistics
+Machine Learning · Deep Learning · NLP · Generative AI · RAG
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=sunilach12&show_icons=true&theme=dark" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sunilach12&layout=compact&theme=dark" alt="Top Languages" />
-</p>
+**Tools & Frameworks**
 
+FastAPI · LangChain · Pandas · NumPy · Git · GitHub
 
-## Connect with Me
+**Databases & Infrastructure**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sunil-acharya-7aa867338)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/sunilach12)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:sunilacharya338@gmail.com)
+SQLite · Qdrant · REST APIs
 
 ---
 
-## One Year of Consistency
+## 🚀 Featured Projects
 
-**November 4, 2026 – November 4, 2027**
+### 1. ExamWise AI
+An AI-powered educational problem-solving platform designed to help students learn through curriculum-grounded answers and intelligent retrieval.
 
-> One year of discipline, learning, building, and growth.
+### 2. Chatmodel
+An AI chatbot interface designed for conversational AI applications.
 
-<!-- COUNTDOWN_START -->
-### 336 Days : 23 Hours : 44 Minutes : 04 Seconds
+---
 
-**One year. One commitment. No excuses.**
+## 📊 GitHub Statistics
 
-<!-- COUNTDOWN_END -->
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sunilach12&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sunilach12&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=sunilach12&theme=tokyonight&hide_border=true)
+
+---
+
+## 🐍 My Contribution Activity
+
+![Contribution Snake](https://raw.githubusercontent.com/sunilach12/sunilach12/output/github-contribution-grid-snake-dark.svg)
+
+---
+
+## 📈 Contribution Activity
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=sunilach12&theme=tokyo-night&hide_border=true)
+
+---
+
+## 🤝 Connect With Me
+
+- 🌐 Website: https://sunilacharya3.com.np
+- 💼 LinkedIn: https://www.linkedin.com/in/sunil-acharya-7aa867338/
+- 📧 Email: sunilacharya338@gmail.com
+- 🐙 GitHub: https://github.com/sunilach12
+
+---
+
+### 💡 My Philosophy
+
+*"Learn continuously. Build consistently. Solve meaningful problems."*
+
+⭐ Thanks for visiting my profile!
