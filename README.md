@@ -1,6 +1,6 @@
 # Hi, I'm Sunil Acharya 👋
 
-### BTech Artificial Intelligence Student | Aspiring AI Engineer
+## BTech Artificial Intelligence Student | Aspiring AI Engineer
 
 I am an AI student passionate about building intelligent systems, exploring emerging technologies, and solving real-world problems through Artificial Intelligence.
 
@@ -80,4 +80,5 @@ An AI chatbot interface designed for conversational AI applications.
 
 *"Learn continuously. Build consistently. Solve meaningful problems."*
 
-⭐ Thanks for visiting my profile!
+⭐ Thanks for visiting my profile!!
+
