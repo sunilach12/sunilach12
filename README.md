@@ -18,7 +18,7 @@ I'm a BTech Artificial Intelligence student from Kathmandu, Nepal. I'm learning 
 
 ## 📅 My Learning Journey
 
-- 🗓️ **Started On Github:** 16 June 2025   
+- 🗓️ **Started on GitHub:** 25 June 2025
 - 📂 **Where I document it:** [Python Libraries](https://github.com/sunilach12/PYTHON-LIBRARIES)
 
 - [x] NumPy
@@ -78,10 +78,23 @@ My NumPy and Pandas practice notebooks, notes and exercise solutions.
 
 ## 🤝 Connect With Me
 
-- 🌐 Website: https://sunilacharya3.com.np
-- 💼 LinkedIn: https://www.linkedin.com/in/sunil-acharya-7aa867338/
-- 📧 Email: sunilacharya338@gmail.com
-- 🐙 GitHub: https://github.com/sunilach12
+<p align="center">
+  <a href="https://www.linkedin.com/in/sunil-acharya-7aa867338/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.instagram.com/YOUR_USERNAME/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="mailto:sunilacharya338@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://sunilacharya3.com.np">
+    <img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+  </a>
+  <a href="https://github.com/sunilach12">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
 ---
 
