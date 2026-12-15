@@ -18,8 +18,7 @@ I'm a BTech Artificial Intelligence student from Kathmandu, Nepal. I'm learning 
 
 ## 📅 My Learning Journey
 
-- 🗓️ **Started learning:** DD Month YYYY  <!-- replace with the date of your first commit -->
-- 🎯 **Current goal:** Finish Pandas in 90 days
+- 🗓️ **Started On Github:** 16 June 2025   
 - 📂 **Where I document it:** [Python Libraries](https://github.com/sunilach12/PYTHON-LIBRARIES)
 
 - [x] NumPy
