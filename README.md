@@ -1,63 +1,57 @@
-# Hi, I'm Sunil Acharya 👋
+<h1 align="center">Hi, I'm Sunil Acharya 👋</h1>
 
-## BTech Artificial Intelligence Student | Aspiring AI Engineer
-
-I am an AI student passionate about building intelligent systems, exploring emerging technologies, and solving real-world problems through Artificial Intelligence.
-
-- 🎓 BTech in Artificial Intelligence
-- 🤖 Interested in Machine Learning, Deep Learning, NLP and Generative AI
-- 🧠 Exploring RAG systems and AI engineering
-- 💻 Building practical AI applications
-- 📚 Currently learning: **Pandas** (working through *Pandas Workout*) and strengthening my Python data skills
-- 🌏 Based in Kathmandu, Nepal
-- 🎯 Goal: Become an AI Engineer and contribute to meaningful technology.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=BTech+Artificial+Intelligence+Student;Aspiring+AI+Engineer;Learning+Python%2C+NumPy+%26+Pandas;Building+Practical+AI+Applications" alt="Typing animation" />
+</p>
 
 ---
 
-## 🎯 Current Goal
+## 👨‍💻 About Me
 
-**Finish Pandas in 90 days** (by March 2027), then move on to SQL and Matplotlib.
+I'm a BTech Artificial Intelligence student from Kathmandu, Nepal. I'm learning Python and its data libraries, and building small AI projects along the way. My goal is to become an AI Engineer.
 
-- [x] NumPy fundamentals
-- [ ] Pandas: Series, DataFrames, cleaning, grouping, dates, visualization (in progress)
-- [ ] SQL basics
-- [ ] Matplotlib basics
+- 🤖 Interested in Machine Learning, NLP and Generative AI
+- 🧠 Exploring RAG systems
+- 📚 Currently learning **Pandas**
+
+---
+
+## 📅 My Learning Journey
+
+- 🗓️ **Started learning:** DD Month YYYY  <!-- replace with the date of your first commit -->
+- 🎯 **Current goal:** Finish Pandas in 90 days
+- 📂 **Where I document it:** [Python Libraries](https://github.com/sunilach12/PYTHON-LIBRARIES)
+
+- [x] NumPy
+- [ ] Pandas (in progress)
+- [ ] SQL
+- [ ] Matplotlib
 - [ ] A data project that combines all of them
 
-I document the whole journey, with notebooks and notes, in [Python Libraries](https://github.com/sunilach12/PYTHON-LIBRARIES).
-
 ---
 
-## 🛠️ Tech Stack & Technologies
+## 🛠️ Tech Stack
 
-**Programming Languages**
+**Languages:** Python · JavaScript
 
-Python · JavaScript
+**AI:** Machine Learning · Deep Learning · NLP · Generative AI · RAG
 
-**Artificial Intelligence**
+**Tools:** FastAPI · LangChain · Pandas · NumPy · Git · GitHub · Jupyter
 
-Machine Learning · Deep Learning · NLP · Generative AI · RAG
-
-**Tools & Frameworks**
-
-FastAPI · LangChain · Pandas · NumPy · Git · GitHub · Jupyter
-
-**Databases & Infrastructure**
-
-SQLite · Qdrant · REST APIs
+**Databases:** SQLite · Qdrant · REST APIs
 
 ---
 
 ## 🚀 Featured Projects
 
 ### 1. ExamWise AI
-An AI-powered educational problem-solving platform designed to help students learn through curriculum-grounded answers and intelligent retrieval.
+An AI-powered platform that helps students learn through curriculum-grounded answers and intelligent retrieval.
 
 ### 2. Chatmodel
-An AI chatbot interface designed for conversational AI applications.
+An AI chatbot interface for conversational AI applications.
 
 ### 3. [Python Libraries](https://github.com/sunilach12/PYTHON-LIBRARIES)
-My learning repository for NumPy and Pandas: practice notebooks, concept notes, and exercise solutions, organised by library and chapter.
+My NumPy and Pandas practice notebooks, notes and exercise solutions.
 
 ---
 
@@ -71,13 +65,13 @@ My learning repository for NumPy and Pandas: practice notebooks, concept notes, 
 
 ---
 
-## 🐍 My Contribution Activity
+## 🐍 Contribution Activity
 
 ![Contribution Snake](https://raw.githubusercontent.com/sunilach12/sunilach12/output/github-contribution-grid-snake-dark.svg)
 
 ---
 
-## 📈 My GitHub Activity
+## 📈 GitHub Activity
 
 ![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sunilach12&theme=tokyo-night&hide_border=true)
 
@@ -92,8 +86,6 @@ My learning repository for NumPy and Pandas: practice notebooks, concept notes, 
 
 ---
 
-### 💡 My Philosophy
+<p align="center"><i>"Learn continuously. Build consistently. Solve meaningful problems."</i></p>
 
-*"Learn continuously. Build consistently. Solve meaningful problems."*
-
-⭐ Thanks for visiting my profile!
+<p align="center">⭐ Thanks for visiting my profile!</p>
