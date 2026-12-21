@@ -29,10 +29,10 @@ My long-term goal is to become an **AI Engineer** and eventually build meaningfu
 
 ---
 
-## 📚 My Learning Journey
+<!-- ## 📚 My Learning Journey
 
-I believe strong fundamentals are the foundation of great engineering.
-
+I believe strong fundamentals are the foundation of great engineering. -->
+<!-- 
 | Topic | Status |
 |---|---|
 | Python | 🔄 Learning & Practice |
@@ -44,7 +44,7 @@ I believe strong fundamentals are the foundation of great engineering.
 | Machine Learning | 🎯 Future Goal |
 | Deep Learning | 🎯 Future Goal |
 
-📂 **Learning Repository:** [Python Libraries](https://github.com/sunilach12/PYTHON-LIBRARIES)
+📂 **Learning Repository:** [Python Libraries](https://github.com/sunilach12/PYTHON-LIBRARIES) -->
 
 ---
 
