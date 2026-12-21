@@ -148,7 +148,7 @@ A learning repository containing Python library notebooks, practice exercises, n
 ---
 
 
-## 🌱 My Philosophy
+ 
 
 <h2 align="center">"Walk Slow, but Never Backward."</h2>
 <p align="center">
