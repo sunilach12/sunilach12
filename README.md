@@ -2,55 +2,35 @@
 # 👋 Hi, I'm Sunil Acharya
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=BTech+Artificial+Intelligence+Student;Aspiring+AI+Engineer;Learning+Python+%26+Data+Science;Learning+by+Building+Real+Projects" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Artificial+Intelligence+Enthusiast;Aspiring+AI+Engineer;Python+%7C+Data+Science+%7C+Technology;Building+Ideas+Into+Reality" alt="Typing SVG" />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Focus-Artificial%20Intelligence-00F7FF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Learning-Always-8A2BE2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Building-Projects-success?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Passion-Technology-8A2BE2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Mindset-Consistency-success?style=for-the-badge" />
 </p>
 
 ---
 
 ## 🧑‍💻 About Me
 
-I'm a **BTech Artificial Intelligence student** from Kathmandu, Nepal, passionate about technology, problem-solving, and building practical applications.
+I'm **Sunil Acharya**, a BTech Artificial Intelligence student from Nepal with a strong interest in technology, innovation, and problem-solving.
 
-I'm strengthening my programming and data-handling foundations while gradually exploring the world of Artificial Intelligence.
+I enjoy exploring how technology works and turning ideas into practical solutions.
 
-My long-term goal is to become an **AI Engineer** and eventually build meaningful technology products and businesses.
-
-- 🐍 Learning Python and its data libraries.
-- 🔢 Practising NumPy and currently learning Pandas.
-- 🗄️ Learning SQL and database concepts.
-- 💡 Interested in Machine Learning, NLP, Generative AI, and AI-powered applications.
-- 🛠️ Learning through practice and personal projects.
-
----
-
-<!-- ## 📚 My Learning Journey
-
-I believe strong fundamentals are the foundation of great engineering. -->
-<!-- 
-| Topic | Status |
-|---|---|
-| Python | 🔄 Learning & Practice |
-| NumPy | ✅ Completed |
-| Pandas | 🔄 In Progress |
-| SQL | 📖 Learning |
-| Oracle Database | 📖 Learning |
-| Matplotlib | ⏳ Upcoming |
-| Machine Learning | 🎯 Future Goal |
-| Deep Learning | 🎯 Future Goal |
-
-📂 **Learning Repository:** [Python Libraries](https://github.com/sunilach12/PYTHON-LIBRARIES) -->
+- 🤖 Interested in Artificial Intelligence and Machine Learning.
+- 🐍 Python enthusiast.
+- 📊 Interested in Data Science and data analysis.
+- 🗄️ Exploring databases and software development.
+- 💡 Passionate about innovation and building useful technology.
+<!-- - 🚀 Aspiring AI Engineer and future entrepreneur. -->
 
 ---
 
 ## 🛠️ Technologies & Tools
 
-**Programming Languages & Web Basics**
+**Programming & Web Technologies**
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,js,html,css" />
@@ -73,26 +53,8 @@ I believe strong fundamentals are the foundation of great engineering. -->
 **Developer Tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter" alt="Git, GitHub, VS Code and Jupyter" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter" alt="Developer Tools" />
 </p>
-
----
-
-## 🚀 Featured Projects
-
-### 1. ExamWise AI
-
-An AI-powered educational platform designed to help students learn through curriculum-grounded answers and intelligent information retrieval.
-
-### 2. Chatmodel
-
-A chatbot interface for exploring conversational AI applications.
-
-### 3. Python Libraries
-
-A learning repository containing Python library notebooks, practice exercises, notes, and solutions.
-
-🔗 [Explore Python Libraries](https://github.com/sunilach12/PYTHON-LIBRARIES)
 
 ---
 
@@ -147,15 +109,14 @@ A learning repository containing Python library notebooks, practice exercises, n
 
 ---
 
-
- 
-
 <h2 align="center">"Walk Slow, but Never Backward."</h2>
+
 <p align="center">
-  <i>Progress may be slow, but consistency will take me closer to my goals.</i>
+  <i>Consistency creates what motivation cannot.</i>
 </p>
 
 <h2 align="center">"Don't Compete With Me. It's Your Loss."</h2>
+
 <p align="center">
   <i>I focus on my growth, not your race.</i>
 </p>
@@ -163,5 +124,5 @@ A learning repository containing Python library notebooks, practice exercises, n
 ---
 
 <p align="center">
-  ⭐ Thanks for visiting my profile! Let's learn, build, and grow together.
+  ⭐ Thanks for visiting my profile!
 </p>
