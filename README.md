@@ -1,5 +1,5 @@
 
-# 👋 Hi, I'm Sunil Acharya
+#  Hi, I'm Sunil Acharya
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Artificial+Intelligence+Enthusiast;Aspiring+AI+Engineer;Python+%7C+Data+Science+%7C+Technology;Building+Ideas+Into+Reality" alt="Typing SVG" />
